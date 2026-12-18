@@ -1,0 +1,10 @@
+SOIL COMPACTION ANALYSIS REPORT
+================================
+
+Total samples: 10
+Average water content: 15.00%
+Average dry density: 1.526 g/cm3
+Measured MDD: 1.650 g/cm3
+Measured OMC: 16.00%
+Estimated MDD: 1.620 g/cm3
+Estimated OMC: 16.024%
